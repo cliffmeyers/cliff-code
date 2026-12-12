@@ -6,7 +6,7 @@ changelog:
     - title: 🚀 Features
       labels: [feature]
     - title: 🐛 Bug Fixes
-      labels: [bug]
+      labels: [fix]
     - title: 📖 Docs
       labels: [docs]
     - title: 🧹 Maintenance
